@@ -94,7 +94,7 @@ export const teamMembers = [
   {
     name: "Pinaki Gakhar",
     role: "Founder & Director",
-    bio: "Pinaki Gakhar is the Founder and Director of Ishkki Foundation. He leads the organisation's strategic vision, partnerships, and long-term initiatives, ensuring that every programme is rooted in research, collaboration, and sustainable impact. Under his leadership, the Foundation is building platforms and initiatives that contribute to a more inclusive and equitable society.",
+    bio: "Pinaki Gakhar is the Founder and Director of Ishkki Foundation. She leads the organisation's strategic vision, partnerships, and long-term initiatives, ensuring that every programme is rooted in research, collaboration, and sustainable impact. Under her leadership, the Foundation is building platforms and initiatives that contribute to a more inclusive and equitable society.",
   },
   {
     name: "Meenu Gakhar",

@@ -24,7 +24,9 @@ export const metadata: Metadata = {
   },
   description: site.description,
   icons: {
-    icon: "/logo.png",
+    icon: [{ url: "/logo.png", type: "image/png" }],
+    apple: "/logo.png",
+    shortcut: "/logo.png",
   },
 };
 
